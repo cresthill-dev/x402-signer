@@ -1,0 +1,4 @@
+{
+  "5d3f18c78d1c2e7f25c69072d85866558f582c816ef4f06f3df90a41a2bb67d3": { "name": "agent-primary", "dailyCapUsd": 2.0 },
+  "7c9c1a6e3e94787260b42a17f5f24d47d972c5e62886f677f5194a0172b5357e": "agent-worker"
+}

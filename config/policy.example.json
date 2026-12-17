@@ -1,0 +1,22 @@
+{
+  "paused": false,
+  "defaultPerCallCapUsd": 1.0,
+  "dailyCapUsd": 4.0,
+  "maxTtlSeconds": 600,
+  "allowedDomains": {
+    "api.exa.ai": {
+      "allowedPathPrefixes": ["/search", "/contents", "/findSimilar", "/answer"]
+    },
+    "blockrun.ai": {
+      "allowedPathPrefixes": ["/api/v1/chat/completions", "/api/v1/models"],
+      "defaultMaxTokens": 1024
+    },
+    "x402.api.agentmail.to": {
+      "maxPerCallUsd": 2.0,
+      "allowedPathPrefixes": ["/v0/inboxes"],
+      "allowedPayees": ["0x6e3184C204e596dED89E8A5693B602097F4Ab687"],
+      "allowedResourceOrigins": ["https://api.paysponge.com"],
+      "allowZeroAmount": true
+    }
+  }
+}

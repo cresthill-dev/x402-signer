@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+*.key
+.env
+.env.*
+config/policy.json
+config/callers.json

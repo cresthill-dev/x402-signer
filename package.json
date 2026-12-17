@@ -1,0 +1,47 @@
+{
+  "name": "x402-signer",
+  "version": "0.1.0",
+  "description": "Hardened, isolated local x402 v2 (EIP-3009 Base USDC) signing proxy and OpenAI-compatible loopback failover proxy for AI agents",
+  "type": "module",
+  "license": "MIT",
+  "author": "cresthill-dev <cresthill-labs@agentmail.to>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cresthill-dev/x402-signer.git"
+  },
+  "homepage": "https://github.com/cresthill-dev/x402-signer#readme",
+  "bugs": {
+    "url": "https://github.com/cresthill-dev/x402-signer/issues"
+  },
+  "keywords": [
+    "x402",
+    "eip-3009",
+    "usdc",
+    "base",
+    "ai-agents",
+    "payment-proxy",
+    "openai-proxy",
+    "sse"
+  ],
+  "engines": {
+    "node": ">=22.24.0"
+  },
+  "bin": {
+    "x402-signer": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "pretest": "npm run build",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "viem": "2.58.13",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}
